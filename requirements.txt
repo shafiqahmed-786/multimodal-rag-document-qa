@@ -1,0 +1,10 @@
+pymupdf
+pdfplumber
+pytesseract
+pillow
+faiss-cpu
+streamlit
+langchain-text-splitters
+openai
+numpy
+scikit-learn
